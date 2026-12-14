@@ -2,9 +2,11 @@ name: Calculator CI
 
 on:
   push:
-    branches: [main]
+    trigger:
+      main
   pull_request:
-    branches: [main]
+    trigger:
+      main
 
 permissions:
   contents: read
