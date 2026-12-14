@@ -31,8 +31,8 @@ missing feature is acceptable; retain the test in the final suite.
 - Before/fix commits: one commit on passed test: 9b4479f9c663e46b7be0943ba6504eceae4a3712
 - Failing/passing local runs: manually did a test after changing the calculator subtract function to a plus
 - Failing/passing CI runs: pushed an error on feature branch, ci.yml picked it up: github.com/sebastiannhoward-wq/calculator/actions/runs/49408734169/job/152077885854#step:5:59, commit hash: 1a7df838a4ae7c7b671cbabbeca8564fc0171d3b, files saved in evidence[URLs, matching commit hashes and saved in evidence
-- CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+- CI diagnosis: on event of a push or pull request on any branch, a test is ran on github, runs on ubuntu-latest, job is to run tests, test failed on subtraction, github provided the check.sh output on failed test
+- Cause and implementation fix: I just had to get rid of the part that specified that these tests are only ran on main, I also had an issue with multiple files of the same name in the same repository, which i fixed by not allowing the same name
 
 ## 3. Repeatable checks and local hook
 
