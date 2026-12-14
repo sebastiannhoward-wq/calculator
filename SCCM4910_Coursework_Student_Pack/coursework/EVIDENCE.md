@@ -26,8 +26,8 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
+- Requirement and retained test: run on pytest, used test function test_missing_requirement and tests for missing operator
+- Expected result and actual failure: expects a return of None, this occurs with missing inputs
 - Before/fix commits: [hashes]
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]

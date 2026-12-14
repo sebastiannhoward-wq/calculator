@@ -1,4 +1,4 @@
-from calculator import add, subtract, multiply, divide, CircleArea
+from calculator import add, subtract, multiply, divide, CircleArea, errorFunc
 
 def test_add():
 	assert add(2, 3) == 5
@@ -25,3 +25,6 @@ def test_negative_addition():
 
 def test_circleArea():
 	assert CircleArea(-4) == "Error"
+
+def test_missing_requirement():
+	assert errorFunc(5, "", 3) == None
