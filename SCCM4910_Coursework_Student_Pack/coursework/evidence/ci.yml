@@ -1,9 +1,12 @@
 name: Calculator CI
 
 on:
-  pull_request
-    branches: main
-  tests
+  push:
+    trigger:
+      main
+  pull_request:
+    trigger:
+      main
 
 permissions:
   contents: read
@@ -13,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the code
-        uses: python-version: "3.13"
+        uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v7
         with:

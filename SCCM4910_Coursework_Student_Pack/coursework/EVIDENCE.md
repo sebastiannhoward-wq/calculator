@@ -28,9 +28,9 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Requirement and retained test: run on pytest, used test function test_missing_requirement and tests for missing operator
 - Expected result and actual failure: expects a return of None, this occurs with missing inputs
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
+- Before/fix commits: one commit on passed test: 9b4479f9c663e46b7be0943ba6504eceae4a3712
+- Failing/passing local runs: manually did a test after changing the calculator subtract function to a plus
+- Failing/passing CI runs: pushed an error on feature branch, ci.yml picked it up: github.com/sebastiannhoward-wq/calculator/actions/runs/49408734169/job/152077885854#step:5:59, commit hash: 1a7df838a4ae7c7b671cbabbeca8564fc0171d3b, files saved in evidence[URLs, matching commit hashes and saved in evidence
 - CI diagnosis: [event, runner, job, failed step and useful log message]
 - Cause and implementation fix: [explain what changed and why]
 
