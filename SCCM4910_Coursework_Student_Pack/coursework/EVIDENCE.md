@@ -39,8 +39,8 @@ missing feature is acceptable; retain the test in the final suite.
 - Common check script: check.sh is used to call the test, the tests have been added to test_calculator.py with a specific subroutine for the batch calculator
 - Prerequisites and hook installation: both the check.sh script and pre-commit hook must have executable permissions
 - Blocked commit attempt: I purposley changed the multiplication to a division in calculator.py then tested the script until it wouldn't allow the commit, commit before working: e2aec5b6c0f250efc640372530458cd2dba0f22d, branch ahead of origin by one commit still[short transcript, base commit and working-tree state]
-- Permitted commit after the fix: [short transcript and resulting hash]
-- Hook limitations and independent CI checks: [your explanation]
+- Permitted commit after the fix: fixed the multiplication function error, shown in commit: 5e3ab352512677ed2a606c8ff0b6152545c11822
+- Hook limitations and independent CI checks: the hook can perform checks locally, so that errors don't make it all the way to github, ci checks can only take place once they have been pushed
 
 The hook may use the same failure case as section 2 or another case. A blocked
 commit attempt has no new commit hash; identify its base commit and changes.
@@ -49,10 +49,10 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 - Native normal/mixed runs: command for mixed test: python3 batchrunner.py SCCM4910_Coursework_Student_Pack/coursework/data/mixed.csv output.csv (correct output recorded in output.csv)
 command for normal test: python3 batchrunner.py SCCM4910_Coursework_Student_Pack/coursework/data/normal.csv output.csv (here the correct output was entered into output.csv also)
-- Container build/run commands and image tag: [README reference or commands]
-- Input/output transfer: [how files enter and leave the container]
-- Mixed-run interpretation: [summary, one error and later successful records]
-- Python version and Docker environment: [what you used]
+- Container build/run commands and image tag: for build: podman build -t eam:v.1.2.0 ., to run use: podman run --rm eam:v.1.2.0, the image tag should be v.1.2.0
+- Input/output transfer: when they are put from the container to the image, they move into the /app directory, output.csv, output2.csv are made and the calculator files and the data directory and csv files are copied too and then all deleted after running
+- Mixed-run interpretation: I had no errors, I had issues with getting the commands to run correctly in the dockerfile, but the containers and images work perfectly
+- Python version and Docker environment: the python version was the same as the week 8 lab (python: 3.11-slim) and the docker environment was podman version 4.9.3
 
 ## 5. Container checks in CI during development
 
