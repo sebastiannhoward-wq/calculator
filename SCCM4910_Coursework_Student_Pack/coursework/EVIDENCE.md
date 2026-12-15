@@ -37,8 +37,8 @@ missing feature is acceptable; retain the test in the final suite.
 ## 3. Repeatable checks and local hook
 
 - Common check script: check.sh is used to call the test, the tests have been added to test_calculator.py with a specific subroutine for the batch calculator
-- Prerequisites and hook installation: [commands or README reference]
-- Blocked commit attempt: [short transcript, base commit and working-tree state]
+- Prerequisites and hook installation: both the check.sh script and pre-commit hook must have executable permissions
+- Blocked commit attempt: I purposley changed the multiplication to a division in calculator.py then tested the script until it wouldn't allow the commit, commit before working: e2aec5b6c0f250efc640372530458cd2dba0f22d, branch ahead of origin by one commit still[short transcript, base commit and working-tree state]
 - Permitted commit after the fix: [short transcript and resulting hash]
 - Hook limitations and independent CI checks: [your explanation]
 
