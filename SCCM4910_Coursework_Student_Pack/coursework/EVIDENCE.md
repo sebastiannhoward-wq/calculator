@@ -36,7 +36,7 @@ missing feature is acceptable; retain the test in the final suite.
 
 ## 3. Repeatable checks and local hook
 
-- Common check script: [path and invocation used locally and in CI]
+- Common check script: check.sh is used to call the test, the tests have been added to test_calculator.py with a specific subroutine for the batch calculator
 - Prerequisites and hook installation: [commands or README reference]
 - Blocked commit attempt: [short transcript, base commit and working-tree state]
 - Permitted commit after the fix: [short transcript and resulting hash]
@@ -47,7 +47,8 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 4. Native and container batch runs
 
-- Native normal/mixed runs: [commands and saved output/diagnostic paths]
+- Native normal/mixed runs: command for mixed test: python3 batchrunner.py SCCM4910_Coursework_Student_Pack/coursework/data/mixed.csv output.csv (correct output recorded in output.csv)
+command for normal test: python3 batchrunner.py SCCM4910_Coursework_Student_Pack/coursework/data/normal.csv output.csv (here the correct output was entered into output.csv also)
 - Container build/run commands and image tag: [README reference or commands]
 - Input/output transfer: [how files enter and leave the container]
 - Mixed-run interpretation: [summary, one error and later successful records]
