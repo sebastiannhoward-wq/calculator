@@ -20,3 +20,8 @@ Once this command has been run, then run the command ./check.sh
 This command will run the pytest on the calculator and confirm that all of the different functions are working as they should.
 The result should be 4 passes (one for each operation) and a special addition case
 
+## The extension
+This extension will allow a folder of data to be given for the calculator to calculate
+The data will be given in csv files and must follow a pattern
+Column 1 is the operation, Column 2 is the first parameter and Column 3 is the second parameter
+

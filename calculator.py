@@ -20,6 +20,14 @@ def CircleArea(r):
 	else:
 		return "Error"
 
+def errorFunc(a, op, b):
+	if a == 0:
+		return None
+	elif op == "":
+		return None
+	else:
+		return None
+
 def main():
 	while True:
 		a = float(input("First number: "))
@@ -34,7 +42,7 @@ def main():
 		elif op == "/":
 			print("Result:", divide(a, b))
 		else:
-			print("Unknown operator:", op)
+			errorFunc(a, op, b)
 
 
 if __name__ == "__main__":
