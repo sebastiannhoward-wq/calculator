@@ -18,7 +18,7 @@ submit the final CI run as a separate PDF or screenshot.
 
 - Starting commit: 6670ca15134d21a29ffe9b378f6d3f7d0b043e17
 - Reused lab files, tests and examples: calculator.py, ci.yml, deployment.yml, release.yml, test_calculator.py, watch_deployment.py, check.sh, run.sh
-- Feature branch and PR: branch name is: feature [name, URL and saved PR file in evidence/]
+- Feature branch and PR: branch name is: feature,url to evidence: file:///home/howardsn/h-drive/calculator/SCCM4910_Coursework_Student_Pack/coursework/pullRequest.png
 - Self-review: roughly checked that I have the correct understanding of what the project is meant to be about and that I have the correct list of files I will use for the project [what you checked in the diff and the outcome]
 
 ## 2. Test failure, diagnosis and fix
