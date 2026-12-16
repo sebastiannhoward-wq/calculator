@@ -25,3 +25,13 @@ jobs:
         run: python -m pip install -r requirements-dev.txt
       - name: Run the tests
         run: python -m pytest -v
+
+      - name: Install Podman
+        run: sudo apt-get update
+        run: sudo apt-get install -y podman
+
+      - name: Build Podman image
+        run: podman build -t calculator:ci. -f Dockerfile
+
+      - name: Use container to run tests
+        run: podman run --rm calculator.ci
