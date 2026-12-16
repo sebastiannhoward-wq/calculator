@@ -10,9 +10,7 @@ def compareData (output, expected):
 
     if outputcsv != expectedcsv:
         print("files do not match")
-        expectedcsv.close()
         sys.exit(1)
-    expectedcsv.close()
 
 
 #1 is the normal csv file
