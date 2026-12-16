@@ -35,4 +35,4 @@ jobs:
         run: podman build -t calculator:ci. -f Dockerfile
 
       - name: Use container to run tests
-        run: podman run --rm calculator.ci
+        run: podman run --rm calculator:ci
