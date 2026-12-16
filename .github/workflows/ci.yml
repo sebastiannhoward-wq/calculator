@@ -32,7 +32,8 @@ jobs:
           sudo apt-get install -y podman
 
       - name: Clear credentials
-        run: podman logout docker.io || true
+        run: |
+          podman logout docker.io || true
 
       - name: Build Podman image
         run: podman build -t calculator:ci. -f Dockerfile
