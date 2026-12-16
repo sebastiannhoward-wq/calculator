@@ -36,9 +36,7 @@ jobs:
           podman logout docker.io || true
 
       - name: Build Podman image
-        run: |
-          echo '{"auths": {}}' > /tmp/empty-auth.json
-          podman pull --authfile /tmp/empty-auth.json docker.io/library/python:3.11-slim
+        run: podman build -t localhost/calculator:ci -f Dockerfile
 
       - name: Use container to run tests
-        run: podman run --rm calculator:ci
+        run: podman run --rm localhost/calculator:ci
